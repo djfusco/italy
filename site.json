@@ -1,0 +1,194 @@
+{
+  "id": "c4a131d5-2647-4b7b-bbe2-f6e85238c223",
+  "title": "blog",
+  "author": "",
+  "description": "skeleton from-skeleton",
+  "license": "by-sa",
+  "metadata": {
+    "author": {},
+    "site": {
+      "name": "blog",
+      "logo": "assets/banner.jpg",
+      "settings": {
+        "lang": "en-US",
+        "publishPagesOn": true,
+        "canonical": true,
+        "pathauto": true
+      },
+      "created": 1794663415,
+      "updated": 1794663415,
+      "git": {
+        "vendor": "github",
+        "branch": "gh-pages"
+      }
+    },
+    "theme": {
+      "path": "@haxtheweb/clean-one/clean-one.js",
+      "name": "Clean One",
+      "thumbnail": "@haxtheweb/haxcms-elements/lib/theme-screenshots/theme-clean-one-thumb.jpg",
+      "description": "Start with a blank site using the Clean One",
+      "category": [
+        "Course"
+      ],
+      "hidden": false,
+      "terrible": false,
+      "element": "clean-one",
+      "variables": {
+        "icon": "maps:local-cafe",
+        "hexCode": "#aeff00",
+        "cssVariable": "--simple-colors-default-theme-light-blue-7"
+      }
+    },
+    "node": {
+      "fields": {}
+    },
+    "platform": {}
+  },
+  "items": [
+    {
+      "id": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+      "indent": 0,
+      "location": "pages/57ac5d3c-5db6-e3eb-58f9-5973a2f469a6/index.html",
+      "slug": "home",
+      "order": 0,
+      "parent": null,
+      "title": "Daily Roast: Bean Edition",
+      "description": "",
+      "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "tags": [],
+        "created": 1794663415,
+        "updated": 1794663415,
+        "files": []
+      }
+    },
+    {
+      "id": "f55208f1-67cf-c16e-60bf-b2883c94f29f",
+      "indent": 1,
+      "location": "pages/f55208f1-67cf-c16e-60bf-b2883c94f29f/index.html",
+      "slug": "the-journal/third-space",
+      "order": 0,
+      "parent": "b9f33e46-9b91-6a49-95f9-42ee22832376",
+      "title": "Third Space",
+      "description": "",
+      "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "tags": [],
+        "created": 1794663415,
+        "updated": 1794663415,
+        "files": []
+      }
+    },
+    {
+      "id": "25dc88e3-5732-02ba-9640-5cd50eaf569c",
+      "indent": 0,
+      "location": "pages/25dc88e3-5732-02ba-9640-5cd50eaf569c/index.html",
+      "slug": "coffee-compass",
+      "order": 1,
+      "parent": null,
+      "title": "The Coffee Compass: Types & Profiles",
+      "description": "",
+      "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "tags": [],
+        "created": 1794663415,
+        "updated": 1794663415,
+        "files": []
+      }
+    },
+    {
+      "id": "f0232548-1c63-70fa-641e-a5aa87a80087",
+      "indent": 1,
+      "location": "pages/f0232548-1c63-70fa-641e-a5aa87a80087/index.html",
+      "slug": "the-journal/science-of-bloom",
+      "order": 1,
+      "parent": "b9f33e46-9b91-6a49-95f9-42ee22832376",
+      "title": "Science of Bloom",
+      "description": "",
+      "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "tags": [],
+        "created": 1794663415,
+        "updated": 1794663415,
+        "files": []
+      }
+    },
+    {
+      "id": "70e4ddde-34c8-1689-8ee3-c9c7dbacdb82",
+      "indent": 0,
+      "location": "pages/70e4ddde-34c8-1689-8ee3-c9c7dbacdb82/index.html",
+      "slug": "coffee-talk",
+      "order": 2,
+      "parent": null,
+      "title": "Coffee Talk",
+      "description": "",
+      "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "tags": [],
+        "created": 1794663415,
+        "updated": 1794663415,
+        "files": []
+      }
+    },
+    {
+      "id": "c2ca6b74-665e-0a14-0ccc-1452f1343227",
+      "indent": 1,
+      "location": "pages/c2ca6b74-665e-0a14-0ccc-1452f1343227/index.html",
+      "slug": "the-journal/washed-vs-natural",
+      "order": 2,
+      "parent": "b9f33e46-9b91-6a49-95f9-42ee22832376",
+      "title": "Washed vs. Natural",
+      "description": "",
+      "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "tags": [],
+        "created": 1794663415,
+        "updated": 1794663415,
+        "files": []
+      }
+    },
+    {
+      "id": "36366686-4250-f436-fdaf-4f0aee38f10f",
+      "indent": 0,
+      "location": "pages/36366686-4250-f436-fdaf-4f0aee38f10f/index.html",
+      "slug": "the-sourcing",
+      "order": 3,
+      "parent": null,
+      "title": "The Sourcing",
+      "description": "",
+      "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "tags": [],
+        "created": 1794663415,
+        "updated": 1794663415,
+        "files": []
+      }
+    },
+    {
+      "id": "b9f33e46-9b91-6a49-95f9-42ee22832376",
+      "indent": 0,
+      "location": "pages/b9f33e46-9b91-6a49-95f9-42ee22832376/index.html",
+      "slug": "the-journal",
+      "order": 4,
+      "parent": null,
+      "title": "The Journal",
+      "description": "",
+      "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "tags": [],
+        "created": 1794663415,
+        "updated": 1794663415,
+        "files": []
+      }
+    }
+  ],
+  "location": "/app/6f376e98adc8c9ea/_sites/blog/index.html"
+}

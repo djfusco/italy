@@ -1,0 +1,32 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/",
+      "item": [
+        {
+          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api",
+          "rel": "service"
+        }
+      ],
+      "service-desc": [
+        {
+          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/openapi.json?profile=public",
+          "type": "application/json",
+          "title": "Public profile: operations that work without logging in"
+        },
+        {
+          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/openapi",
+          "type": "application/json"
+        },
+        {
+          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/openapi.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/openapi.yaml",
+          "type": "application/yaml"
+        }
+      ]
+    }
+  ]
+}

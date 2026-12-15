@@ -1,0 +1,31 @@
+# blog
+
+HAXcms is a file-based CMS: authored pages and metadata are stored as portable files, not locked into a database-only workflow.
+The canonical site structure is `site.json`, represented in JSON Outline Schema (`id`, `parent`, `order`, `slug`, `location`, and `metadata`).
+Use HAX CLI and ecosystem tooling to maintain human-authored content while keeping machine-readable outputs synchronized.
+Managed files (feeds, search indexes, manifests, and this `llms.txt`) are generated artifacts and should be rebuilt by tooling.
+
+## Core resources
+- [site.json](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/site.json): Canonical site manifest and navigation tree in JSON Outline Schema format.
+- [llms.txt](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/llms.txt): LLM-oriented guide to this site and its machine-readable resources.
+- [llms-full.txt](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/llms-full.txt): The whole site as one markdown document, in outline order.
+- [Whole site as HTML](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/v1/site/export/html): Every page in one HTML document.
+- [AGENTS.md](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/AGENTS.md): Instructions for AI agents working on this site's files.
+
+## Pages
+- [Daily Roast: Bean Edition](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/pages/57ac5d3c-5db6-e3eb-58f9-5973a2f469a6/index.md): Decoding the Bean. Exploring the science, the stories, and the perfect pours behind the world’s most popular fuel.
+- [Third Space](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/pages/f55208f1-67cf-c16e-60bf-b2883c94f29f/index.md): Why We Build Businesses in Coffee Shops There is a sociological concept called the "Third Space"—a place that isn't home (the first space) and isn't the office (the second space).
+- [The Coffee Compass: Types & Profiles](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/pages/25dc88e3-5732-02ba-9640-5cd50eaf569c/index.md): Four coffees I keep coming back to, what they taste like, and where to find them around State College.
+- [Science of Bloom](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/pages/f0232548-1c63-70fa-641e-a5aa87a80087/index.md): Why Your Coffee Needs to Breathe There is a fleeting, magical moment that happens about thirty seconds into a pour-over: the "bloom." As you pour the first splash of hot water over the fresh grounds, the coffee begins to swell and bubble…
+- [Coffee Talk](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/pages/70e4ddde-34c8-1689-8ee3-c9c7dbacdb82/index.md): Topic of the Week: Is “Bulletproof Coffee” (butter or oil) still a thing, or are we back to black coffee?
+- [Washed vs. Natural](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/pages/c2ca6b74-665e-0a14-0ccc-1452f1343227/index.md): Finding Your Flavor Identity If you’ve ever looked at a bag of specialty coffee and seen the words "Washed" or "Natural" and felt confused, you aren’t alone.
+- [The Sourcing](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/pages/36366686-4250-f436-fdaf-4f0aee38f10f/index.md): Top Picks Across the USA Sightglass Coffee (San Francisco): A 1920s warehouse conversion featuring open mezzanine levels and "Shou-sugi-ban" burnt wood.
+- [The Journal](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/pages/b9f33e46-9b91-6a49-95f9-42ee22832376/index.md): Sips & Stories Welcome to The Journal , where we go beyond the cup to explore the culture, craft, and community of coffee.
+
+## Optional
+- [Search index](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/lunrSearchIndex.json): Lunr corpus for quick full-text retrieval.
+- [RSS feed](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/rss.xml): Site updates in RSS format.
+- [Atom feed](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/atom.xml): Site updates in Atom format.
+- [Sitemap](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/sitemap.xml): URL-level discovery map for the published site.
+- [Agent skills](https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/.well-known/agent-skills/index.json): Agent Skills discovery index (agentskills.io v0.2.0) listing skills that teach an agent how to read, author, audit, and remix this site.
+- [HAX skill catalog](https://raw.githubusercontent.com/haxtheweb/praw/stable/skills/index.json): Every HAX agent skill, maintained in PRAW; fetch skills this site does not ship from here.
