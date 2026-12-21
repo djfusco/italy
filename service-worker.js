@@ -15,7 +15,28 @@
 'use strict';
 
 // [path, content hash] for the shell files; the hashes version the shell cache
-var shellFiles = [["index.html","fI4tQ1JKQQ7RNna6wPeisC7rsA3tTn0gi2VNrezl9E"],["site.json","oL3TZ6VwcZk2axZhUzX1zHENq_nISyZQJZnoik9EpU"],["manifest.json","IYaujbx1X18hw8GcxrhQa87QfWANnXggtxR4muZpYw"],["offline.html","z9Fyc9T06UJ6tU1gx4KSp5w4cZ82i3wfutOTIIph63U"],["assets/icon-192x192.png","k4C4DjZEcqOxT8WyXVRmMLra_kVPjpLQSMlp96fxxQ"]];
+var shellFiles = [
+    [
+        "index.html",
+        "nXGtDCDXW2QcxMWPO5jir85EPyG3GGPRzlnqA0w40Us"
+    ],
+    [
+        "site.json",
+        "d7xe_41QLYBU7FMG4wA2_YcMsthUvc265C82W7n7U"
+    ],
+    [
+        "manifest.json",
+        "IYaujbx1X18hw8GcxrhQa87QfWANnXggtxR4muZpYw"
+    ],
+    [
+        "offline.html",
+        "z9Fyc9T06UJ6tU1gx4KSp5w4cZ82i3wfutOTIIph63U"
+    ],
+    [
+        "assets/icon-192x192.png",
+        "k4C4DjZEcqOxT8WyXVRmMLra_kVPjpLQSMlp96fxxQ"
+    ]
+];
 
 function hashString(value) {
   var hash = 5381;

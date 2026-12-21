@@ -1,29 +1,29 @@
 {
   "linkset": [
     {
-      "anchor": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/",
+      "anchor": "/app/47addb44b79387a7/_sites/blog/",
       "item": [
         {
-          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api",
+          "href": "/app/47addb44b79387a7/_sites/blog/x/api",
           "rel": "service"
         }
       ],
       "service-desc": [
         {
-          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/openapi.json?profile=public",
+          "href": "/app/47addb44b79387a7/_sites/blog/x/api/openapi.json?profile=public",
           "type": "application/json",
           "title": "Public profile: operations that work without logging in"
         },
         {
-          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/openapi",
+          "href": "/app/47addb44b79387a7/_sites/blog/x/api/openapi",
           "type": "application/json"
         },
         {
-          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/openapi.json",
+          "href": "/app/47addb44b79387a7/_sites/blog/x/api/openapi.json",
           "type": "application/json"
         },
         {
-          "href": "https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/x/api/openapi.yaml",
+          "href": "/app/47addb44b79387a7/_sites/blog/x/api/openapi.yaml",
           "type": "application/yaml"
         }
       ]

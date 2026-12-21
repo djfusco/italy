@@ -1,8 +1,8 @@
 {
-    "id": "/app/6f376e98adc8c9ea/_sites/blog/",
+    "id": "/app/47addb44b79387a7/_sites/blog/",
     "name": "blog",
     "short_name": "blog",
-    "description": "",
+    "description": "skeleton from-skeleton",
     "icons": [
         {
             "src": "assets/icon-48x48.png",
@@ -47,12 +47,12 @@
             "purpose": "any"
         }
     ],
-    "scope": "/app/6f376e98adc8c9ea/_sites/blog/",
-    "start_url": "/app/6f376e98adc8c9ea/_sites/blog/",
+    "scope": "/app/47addb44b79387a7/_sites/blog/",
+    "start_url": "/app/47addb44b79387a7/_sites/blog/",
     "display": "standalone",
-    "theme_color": "#3f51b5",
-    "background_color": "#3f51b5",
+    "theme_color": "#aeff00",
+    "background_color": "#aeff00",
     "dir": "auto",
-    "lang": "",
+    "lang": "en-US",
     "orientation": "any"
 }

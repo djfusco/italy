@@ -32,8 +32,8 @@ Disallow: /node_modules/
 Disallow: /x/
 Disallow: /system/
 
-Sitemap: https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/sitemap.xml
+Sitemap: /app/47addb44b79387a7/_sites/blog/sitemap.xml
 # llms.txt is not a robots.txt directive (parsers reject unknown ones), so it
 # is named in a comment; agents also find it at the site root and via <link rel="llms">.
-# LLMS: https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/llms.txt
+# LLMS: /app/47addb44b79387a7/_sites/blog/llms.txt
 # END HAXcms managed

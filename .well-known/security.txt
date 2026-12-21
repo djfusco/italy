@@ -2,6 +2,6 @@
 Contact: https://github.com/haxtheweb/issues/security/advisories
 Contact: mailto:hax@psu.edu
 Expires: 2027-05-13T00:00:00.000Z
-Canonical: https://browser.hax.cloud/app/6f376e98adc8c9ea/_sites/blog/.well-known/security.txt
+Canonical: /app/47addb44b79387a7/_sites/blog/.well-known/security.txt
 Policy: https://github.com/haxtheweb/issues/blob/master/SECURITY.md
 Preferred-Languages: en
